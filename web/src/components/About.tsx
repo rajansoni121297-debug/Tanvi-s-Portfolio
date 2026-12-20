@@ -17,7 +17,7 @@ export default function About() {
 
       <div className="grid grid-cols-1 md:grid-cols-[380px_1fr] gap-12 items-start">
         <img
-          src="/about-photo.png"
+          src={`${import.meta.env.BASE_URL}about-photo.png`}
           alt="Portrait of Tanvi Kumar"
           className="w-full md:w-[380px] h-[460px] object-cover block"
         />
