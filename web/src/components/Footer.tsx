@@ -31,7 +31,7 @@ export default function Footer() {
             LinkedIn →
           </a>
           <a
-            href="/cv/tanvi-kumar-cv.pdf"
+            href={`${import.meta.env.BASE_URL}cv/tanvi-kumar-cv.pdf`}
             download="Tanvi-Kumar-CV.pdf"
             onClick={() => fireConfetti()}
             className="text-[15px] font-semibold text-accent no-underline whitespace-nowrap"
