@@ -78,7 +78,7 @@ export const projects: Project[] = [
     desc: 'Redesigning takeaway coffee culture in the UK through a sustainable terracotta cup service system. Masters thesis. CEA Prize winner.',
     meta: 'GSA, Scotland · 2023',
     cta: '7 min read →',
-    image: '/work/crush-cup.png',
+    image: `${import.meta.env.BASE_URL}work/crush-cup.png`,
     detailSlug: 'crush-cup',
   },
   {
@@ -90,7 +90,7 @@ export const projects: Project[] = [
     desc: 'A service design intervention addressing financial exclusion for underserved communities in the UK. System mapping, co-design workshops.',
     meta: 'UK · 2023',
     cta: '9 min read →',
-    image: '/work/nexushift.png',
+    image: `${import.meta.env.BASE_URL}work/nexushift.png`,
   },
   {
     id: 'proj-adanione',
@@ -101,7 +101,7 @@ export const projects: Project[] = [
     desc: "End-to-end usability research for India's largest airport super-app across 5 archetypes.",
     meta: 'India · 2024',
     cta: '8 min read →',
-    image: '/work/adanione.png',
+    image: `${import.meta.env.BASE_URL}work/adanione.png`,
   },
   {
     id: 'proj-noir',
@@ -112,7 +112,7 @@ export const projects: Project[] = [
     desc: 'A minimalist beauty webpage redefining luxury through clean graphics, soft pastels, and deliberate negative space.',
     meta: 'Web · 2024',
     cta: 'View Prototype →',
-    image: '/work/noir-beauty.png',
+    image: `${import.meta.env.BASE_URL}work/noir-beauty.png`,
   },
   {
     id: 'proj-pricegenius',
@@ -123,7 +123,7 @@ export const projects: Project[] = [
     desc: 'Live product webpage for an enterprise AI procurement forecaster. Contributed to a 15% increase in client acquisition.',
     meta: 'Web · 2024',
     cta: 'View Live →',
-    image: '/work/pricegenius-ai.png',
+    image: `${import.meta.env.BASE_URL}work/pricegenius-ai.png`,
   },
   {
     id: 'proj-sirius',
@@ -134,7 +134,7 @@ export const projects: Project[] = [
     desc: 'Flagship homepage unifying 7 enterprise-scale AI products for energy, aviation, and industrial operations.',
     meta: 'Web · 2024',
     cta: 'View Live →',
-    image: '/work/sirius-digitech.png',
+    image: `${import.meta.env.BASE_URL}work/sirius-digitech.png`,
   },
   {
     id: 'proj-alife',
@@ -145,7 +145,7 @@ export const projects: Project[] = [
     desc: 'Packaging identity rooted in clean living and minimal material waste.',
     meta: '2022',
     cta: '5 min read →',
-    image: '/work/alife.png',
+    image: `${import.meta.env.BASE_URL}work/alife.png`,
   },
   {
     id: 'proj-vedas',
@@ -156,7 +156,7 @@ export const projects: Project[] = [
     desc: 'Packaging design drawing from ancient Indian philosophy and botanical illustration.',
     meta: '2022',
     cta: '4 min read →',
-    image: '/work/the-vedas.png',
+    image: `${import.meta.env.BASE_URL}work/the-vedas.png`,
   },
   {
     id: 'proj-greendot',
@@ -167,7 +167,7 @@ export const projects: Project[] = [
     desc: 'Brand identity for an agritech company — balancing trust, modernity, and agricultural rootedness.',
     meta: '2022',
     cta: '4 min read →',
-    image: '/work/green-dot-agro.png',
+    image: `${import.meta.env.BASE_URL}work/green-dot-agro.png`,
   },
   {
     id: 'proj-xlr8',
@@ -178,7 +178,7 @@ export const projects: Project[] = [
     desc: 'Brand identity for an aerospace startup — precision, ambition, and futurism.',
     meta: '2023',
     cta: '3 min read →',
-    image: '/work/xlr8-aerospace.png',
+    image: `${import.meta.env.BASE_URL}work/xlr8-aerospace.png`,
   },
   {
     id: 'proj-figma-collection',
@@ -189,7 +189,7 @@ export const projects: Project[] = [
     desc: 'A product collection interface designed around flexible customization and clear visual choice.',
     meta: 'Figma',
     cta: 'View Prototype →',
-    image: '/work/figma/a-collection-built-around-choice.png',
+    image: `${import.meta.env.BASE_URL}work/figma/a-collection-built-around-choice.png`,
     link: 'https://www.figma.com/proto/MOVj036d2JcGSiSkkkqewW/PrimeNG--Copy-?node-id=1016-44&viewport=584%2C466%2C0.09&t=pG5kuRAklTvZ6YqG-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1009%3A179&page-id=1008%3A19',
   },
   {
@@ -201,7 +201,7 @@ export const projects: Project[] = [
     desc: 'An interactive configurator letting riders build and preview a custom bicycle in real time.',
     meta: 'Figma',
     cta: 'View Prototype →',
-    image: '/work/figma/bicycle-customization-experience.png',
+    image: `${import.meta.env.BASE_URL}work/figma/bicycle-customization-experience.png`,
     link: 'https://www.figma.com/proto/MOVj036d2JcGSiSkkkqewW/PrimeNG--Copy-?node-id=625-21&viewport=515%2C230%2C0.04&t=CsTOOdPKvsP3cDeq-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=613%3A167&desktop-link-click-timestamp=1783787160925&desktop-ul-exp-bucket=V&page-id=610%3A119',
   },
   {
@@ -213,7 +213,7 @@ export const projects: Project[] = [
     desc: 'A grocery app concept streamlining daily fresh-produce shopping with fast, visual browsing.',
     meta: 'Figma',
     cta: 'View Prototype →',
-    image: '/work/figma/daily-veggie-shopping-experience.png',
+    image: `${import.meta.env.BASE_URL}work/figma/daily-veggie-shopping-experience.png`,
     link: 'https://www.figma.com/proto/MOVj036d2JcGSiSkkkqewW/PrimeNG--Copy-?node-id=3345-530&viewport=-2129%2C-1478%2C0.16&t=oDpgW3xgmFB6q5RE-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=3406%3A542&show-proto-sidebar=1&desktop-link-click-timestamp=1783787185289&desktop-ul-exp-bucket=V&page-id=1252%3A2',
   },
   {
@@ -225,7 +225,7 @@ export const projects: Project[] = [
     desc: 'An immersive digital runway experience translating fashion week energy into a mobile interface.',
     meta: 'Figma',
     cta: 'View Prototype →',
-    image: '/work/figma/fashion-runway-experience.png',
+    image: `${import.meta.env.BASE_URL}work/figma/fashion-runway-experience.png`,
     link: 'https://www.figma.com/proto/MOVj036d2JcGSiSkkkqewW/PrimeNG--Copy-?node-id=1124-3229&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1124%3A3229&desktop-link-click-timestamp=1783787204629&desktop-ul-exp-bucket=V&page-id=1119%3A8258&t=x6pwGBS3CQKEtL7u-',
   },
   {
@@ -237,7 +237,7 @@ export const projects: Project[] = [
     desc: 'A product landing page for a premium headphone brand, built around sound, form, and focus.',
     meta: 'Figma',
     cta: 'View Prototype →',
-    image: '/work/figma/halo-headphones.png',
+    image: `${import.meta.env.BASE_URL}work/figma/halo-headphones.png`,
     link: 'https://www.figma.com/proto/MOVj036d2JcGSiSkkkqewW/PrimeNG--Copy-?node-id=471-48&viewport=164%2C26%2C0.09&t=7TCFtr4edtjw4EYW-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=470%3A6172&desktop-link-click-timestamp=1783787228819&desktop-ul-exp-bucket=V&page-id=443%3A372&show-proto-sidebar=1',
   },
   {
@@ -249,7 +249,7 @@ export const projects: Project[] = [
     desc: 'A playful ordering flow for building a custom ice cream, from base to toppings.',
     meta: 'Figma',
     cta: 'View Prototype →',
-    image: '/work/figma/ice-cream-selection.png',
+    image: `${import.meta.env.BASE_URL}work/figma/ice-cream-selection.png`,
     link: 'https://www.figma.com/proto/MOVj036d2JcGSiSkkkqewW/PrimeNG--Copy-?node-id=1102-141&starting-point-node-id=1096%3A18&scaling=scale-down&content-scaling=fixed&t=TRbVfEnHlt1asYwG-1&desktop-link-click-timestamp=1783787287155&desktop-ul-exp-bucket=V&page-id=1095%3A17',
   },
   {
@@ -261,7 +261,7 @@ export const projects: Project[] = [
     desc: 'A feedback collection flow redesigned to feel conversational rather than transactional.',
     meta: 'Figma',
     cta: 'View Prototype →',
-    image: '/work/figma/making-feedback-feel-human.png',
+    image: `${import.meta.env.BASE_URL}work/figma/making-feedback-feel-human.png`,
     link: 'https://www.figma.com/proto/MOVj036d2JcGSiSkkkqewW/PrimeNG--Copy-?node-id=3639-845&t=gkqeac3MvfW9xkKE-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=3639%3A845&show-proto-sidebar=1&desktop-link-click-timestamp=1783787311282&desktop-ul-exp-bucket=V&page-id=1252%3A2',
   },
   {
@@ -273,7 +273,7 @@ export const projects: Project[] = [
     desc: 'A motion-first travel app concept using movement and transition to guide destination discovery.',
     meta: 'Figma',
     cta: 'View Prototype →',
-    image: '/work/figma/motion-driven-travel-discovery.png',
+    image: `${import.meta.env.BASE_URL}work/figma/motion-driven-travel-discovery.png`,
     link: 'https://www.figma.com/proto/MOVj036d2JcGSiSkkkqewW/PrimeNG--Copy-?node-id=418-2&viewport=661%2C159%2C0.1&t=PnwXLvWT8vIAjqZZ-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=418%3A2&desktop-link-click-timestamp=1783787335909&desktop-ul-exp-bucket=V&page-id=416%3A10',
   },
   {
@@ -285,7 +285,7 @@ export const projects: Project[] = [
     desc: 'A motion design system exploring how modern brands can express identity through movement.',
     meta: 'Figma',
     cta: 'View Prototype →',
-    image: '/work/figma/motion-led-design-for-modern-brands.png',
+    image: `${import.meta.env.BASE_URL}work/figma/motion-led-design-for-modern-brands.png`,
     link: 'https://www.figma.com/proto/MOVj036d2JcGSiSkkkqewW/PrimeNG--Copy-?node-id=284-534&viewport=694%2C-57%2C0.15&t=9Djx1JGVTGdRuKnU-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=284%3A634&show-proto-sidebar=1&page-id=282%3A92',
   },
   {
@@ -297,7 +297,7 @@ export const projects: Project[] = [
     desc: 'A hackathon platform concept designed to drive nationwide participation and engagement.',
     meta: 'Figma',
     cta: 'View Prototype →',
-    image: '/work/figma/nationwide-engagement-hackathon.png',
+    image: `${import.meta.env.BASE_URL}work/figma/nationwide-engagement-hackathon.png`,
     link: 'https://www.figma.com/proto/GwVmrbs6VcLhxGJDvL2cib/Tarkash-Website?node-id=161-204&viewport=2135%2C248%2C0.07&t=QbupapKXLv4n50Py-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=44%3A147&desktop-link-click-timestamp=1783787356489&desktop-ul-exp-bucket=V&page-id=0%3A1',
   },
   {
@@ -309,7 +309,7 @@ export const projects: Project[] = [
     desc: 'An ordering experience for a smoothie brand centered on freshness, simplicity, and speed.',
     meta: 'Figma',
     cta: 'View Prototype →',
-    image: '/work/figma/pure-smoothie-experience.png',
+    image: `${import.meta.env.BASE_URL}work/figma/pure-smoothie-experience.png`,
     link: 'https://www.figma.com/proto/MOVj036d2JcGSiSkkkqewW/PrimeNG--Copy-?node-id=3581-1493&viewport=603%2C-1055%2C0.11&t=YHFDSZXzqHcif2E4-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=3581%3A1493&show-proto-sidebar=1&desktop-link-click-timestamp=1783787378130&desktop-ul-exp-bucket=V&page-id=560%3A2',
   },
   {
@@ -321,7 +321,7 @@ export const projects: Project[] = [
     desc: 'A brand and product interface exploration for a yogurt line, balancing warmth and clarity.',
     meta: 'Figma',
     cta: 'View Prototype →',
-    image: '/work/figma/yogurt-project.png',
+    image: `${import.meta.env.BASE_URL}work/figma/yogurt-project.png`,
     link: 'https://www.figma.com/proto/MOVj036d2JcGSiSkkkqewW/PrimeNG--Copy-?node-id=4000-305&viewport=393%2C-791%2C0.05&t=iWueF9V5zv7Hh6j7-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=4000%3A167&show-proto-sidebar=1&page-id=610%3A119',
   },
 ];
