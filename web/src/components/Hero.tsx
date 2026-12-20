@@ -67,7 +67,7 @@ export default function Hero() {
           See my work →
         </a>
         <a
-          href="/cv/tanvi-kumar-cv.pdf"
+          href={`${import.meta.env.BASE_URL}cv/tanvi-kumar-cv.pdf`}
           download="Tanvi-Kumar-CV.pdf"
           onClick={() => fireConfetti()}
           className="font-medium text-sm text-ink no-underline border-b-[1.5px] border-ink pb-[3px] whitespace-nowrap focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-2"
